@@ -1,5 +1,5 @@
 {
-  "last_bar_time": 1796006040,
+  "last_bar_time": 1796040960,
   "tiers": {
     "100": {
       "balance": 108.91236442977417,
@@ -37,18 +37,18 @@
   "wins_with_alert": 2,
   "trades_without_alert": 44,
   "wins_without_alert": 12,
-  "day": "2026-11-29",
-  "range_high": 3652.4,
-  "range_low": 3650.7,
-  "day_atr": 3.050000000000052,
-  "range_ok": true,
-  "traded_today": true,
-  "alerted_up": true,
+  "day": "2026-11-30",
+  "range_high": null,
+  "range_low": null,
+  "day_atr": null,
+  "range_ok": false,
+  "traded_today": false,
+  "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3653.6,
-    3652.3,
-    3651.7
+    3633.3,
+    3632.8,
+    3631.2
   ],
   "open_trade": null
 }
