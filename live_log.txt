@@ -178,3 +178,6 @@
 [2026-11-29 20:56:02 UTC] 🔔 ALERT FIRED - WATCH BUY  approaching 3652.40  [alert_id=2026-11-29-UP]
 [2026-11-29 20:56:02 UTC] >>> BUY SIGNAL  entry~3653.20  SL 3650.15  TP 3663.88  (had_alert=True)
 [2026-11-29 20:56:02 UTC] PAPER TRADE CLOSED  BUY entry 3653.20 -> exit 3663.88  result=TP  R=3.50  (had_alert=True)
+[2026-12-01 02:43:53 UTC] Range set: 3615.30-3628.00 (width 12.70, ATR15 7.21) -> TRADEABLE
+[2026-12-01 02:43:53 UTC] >>> SELL SIGNAL  entry~3614.40  SL 3621.61  TP 3589.18  (had_alert=False)
+[2026-12-01 02:43:53 UTC] PAPER TRADE CLOSED  SELL entry 3614.40 -> exit 3621.61  result=SL  R=-1.00  (had_alert=False)
