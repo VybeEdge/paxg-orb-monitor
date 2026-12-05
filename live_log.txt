@@ -191,3 +191,5 @@
 [2026-12-03 18:03:06 UTC] >>> SELL SIGNAL  entry~3741.80  SL 3759.21  TP 3680.88  (had_alert=True)
 [2026-12-04 09:37:26 UTC] PAPER TRADE CLOSED  SELL entry 3741.80 -> exit 3739.10  result=FLAT  R=0.16  (had_alert=True)
 [2026-12-04 18:22:55 UTC] Range set: 3619.00-3691.20 (width 72.20, ATR15 7.52) -> SKIPPED (range too wide vs ATR)
+[2026-12-05 18:05:07 UTC] Range set: 3745.90-3748.30 (width 2.40, ATR15 4.11) -> TRADEABLE
+[2026-12-05 18:05:07 UTC] >>> BUY SIGNAL  entry~3748.40  SL 3744.29  TP 3762.78  (had_alert=False)
