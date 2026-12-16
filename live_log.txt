@@ -222,3 +222,4 @@
 [2026-12-15 08:22:48 UTC] 🔔 ALERT FIRED - WATCH SELL  approaching 3683.40  [alert_id=2026-12-14-DN]
 [2026-12-15 08:22:48 UTC] >>> SELL SIGNAL  entry~3682.90  SL 3691.67  TP 3652.20  (had_alert=True)
 [2026-12-15 08:22:48 UTC] PAPER TRADE CLOSED  SELL entry 3682.90 -> exit 3652.20  result=TP  R=3.50  (had_alert=True)
+[2026-12-16 03:51:14 UTC] Range set: 3675.30-3693.10 (width 17.80, ATR15 5.76) -> SKIPPED (range too wide vs ATR)
