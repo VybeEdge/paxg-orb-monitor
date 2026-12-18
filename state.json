@@ -1,5 +1,5 @@
 {
-  "last_bar_time": 1797608100,
+  "last_bar_time": 1797624120,
   "tiers": {
     "100": {
       "balance": 110.85772309192818,
@@ -46,9 +46,9 @@
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3619.1,
-    3617.6,
-    3619.3
+    3634.3,
+    3632.3,
+    3633.1
   ],
   "open_trade": null
 }
