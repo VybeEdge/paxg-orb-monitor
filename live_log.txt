@@ -256,3 +256,6 @@
 [2026-12-28 21:04:20 UTC] Range set: 3564.60-3574.70 (width 10.10, ATR15 5.36) -> TRADEABLE
 [2026-12-28 21:04:20 UTC] >>> BUY SIGNAL  entry~3576.50  SL 3571.14  TP 3595.28  (had_alert=False)
 [2026-12-28 21:04:20 UTC] PAPER TRADE CLOSED  BUY entry 3576.50 -> exit 3571.14  result=SL  R=-1.00  (had_alert=False)
+[2026-12-29 19:14:16 UTC] Range set: 3573.30-3580.90 (width 7.60, ATR15 5.79) -> TRADEABLE
+[2026-12-29 19:14:16 UTC] >>> SELL SIGNAL  entry~3570.40  SL 3576.19  TP 3550.15  (had_alert=False)
+[2026-12-29 19:14:16 UTC] PAPER TRADE CLOSED  SELL entry 3570.40 -> exit 3576.19  result=SL  R=-1.00  (had_alert=False)

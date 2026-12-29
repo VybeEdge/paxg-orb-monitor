@@ -1,5 +1,5 @@
 # PAXGUSD ORB - live forward-test summary
-Last updated: 2026-12-29 11:43:03 UTC
+Last updated: 2026-12-29 19:14:16 UTC
 **Provisional settings copied from COMEX-gold backtest - not yet separately validated on PAXGUSD. Paper trading only, no real money involved. Checked on a schedule (see workflow) - notification lag applies.**
 ## Early-warning indicator accuracy
 - Alerts fired: 19
@@ -7,15 +7,15 @@ Last updated: 2026-12-29 11:43:03 UTC
 - Follow-through rate: 100.0%
 
 ## Trades (paper)
-- Total: 72  |  Wins: 21  |  Losses: 51
-- Win rate: 29.2%
-- Total R: 11.29  |  Avg R/trade: 0.157
+- Total: 73  |  Wins: 21  |  Losses: 52
+- Win rate: 28.8%
+- Total R: 10.29  |  Avg R/trade: 0.141
 - Trades WITH a prior alert: 14, win rate 50.0%
-- Trades WITHOUT a prior alert: 58, win rate 24.1%
+- Trades WITHOUT a prior alert: 59, win rate 23.7%
 
 ## Simulated account balances (1% risk per trade, compounding)
 | Starting balance | Current balance | Return | Max drawdown | Trades | Win rate |
 |---|---|---|---|---|---|
-| $100 | $110.52 | +10.52% | -11.50% | 72 | 29.2% |
-| $1,000 | $1,105.16 | +10.52% | -11.50% | 72 | 29.2% |
-| $10,000 | $11,051.59 | +10.52% | -11.50% | 72 | 29.2% |
+| $100 | $109.41 | +9.41% | -11.50% | 73 | 28.8% |
+| $1,000 | $1,094.11 | +9.41% | -11.50% | 73 | 28.8% |
+| $10,000 | $10,941.08 | +9.41% | -11.50% | 73 | 28.8% |
